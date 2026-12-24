@@ -10,7 +10,7 @@
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check src/*.mjs",
+    "check": "node --check src/cli.mjs && node --check src/language.mjs && node --check src/render.mjs && node --check src/render-host.mjs",
     "demo": "node src/cli.mjs render examples/voltage-check.diagram --format html --out reports/demo/voltage-check.html",
     "start": "node src/render-host.mjs"
   },

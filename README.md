@@ -24,7 +24,7 @@ END
 
 ## Local Linux and Windows use
 
-Install **Node.js 22+** and pnpm. This is a portable local tool, not a hosted service or native installer, and has no public website URL.
+Install **Node.js 22+** and pnpm. This is a portable local tool, not a hosted service or native installer, with a separate public synthetic demo.
 
 | Task | Linux / macOS shell | Windows PowerShell or Command Prompt |
 |---|---|---|
@@ -33,7 +33,7 @@ Install **Node.js 22+** and pnpm. This is a portable local tool, not a hosted se
 | Render standalone HTML | `./run-local.sh render examples/voltage-check.diagram --format html --out reports/demo/voltage-check.html` | `run-local.cmd render examples\voltage-check.diagram --format html --out reports\demo\voltage-check.html` |
 | Serve output locally | `./run-local.sh serve reports/demo/voltage-check.html --port=4075` | `run-local.cmd serve reports\demo\voltage-check.html --port=4075` |
 
-The preview server binds only to `127.0.0.1`.
+The preview server binds only to `127.0.0.1` and serves the selected standalone HTML only at its root. The hosted demo renders the bundled synthetic example in memory, never local reports; it binds publicly only in Render.
 
 ## Validation
 
