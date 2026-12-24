@@ -14,7 +14,7 @@ label        = letter, { letter | digit | space | "_" | "-" } ;
 text         = non-empty text ;
 ```
 
-Comments start with `#` or `//`. A `CHECK` must be followed by one or more labelled branches. Branches become outcome nodes and each reconnects to `END` in the initial language version.
+Comments start with `#` or `//` at the start of a line or after whitespace; embedded URL characters are preserved. A `CHECK` must be followed by one or more labelled branches. Branch labels must be unique (case-insensitive). All outcomes rejoin at the next unlabelled statement, or at `END` if there is no continuation.
 
 ```text
 START
